@@ -1,0 +1,11 @@
+# Keep the data snapshot committed (real data, small, ensures reproducibility):
+# data/rates_snapshot.csv is intentionally tracked.
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
+.pytest_cache/
+.DS_Store
